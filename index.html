@@ -182,6 +182,16 @@ blockquote{margin:0;padding:28px 32px;font:500 22px/1.45 Manrope,sans-serif}
 .dish{height:400px}.cinfo{grid-template-columns:1fr}.score{font-size:48px}
 .gallery{grid-auto-rows:160px}
 }
+@media (max-width:760px){
+.hero h1{font-size:clamp(24px,calc(8vw - 4px),60px)!important;hyphens:none!important;overflow-wrap:normal!important}
+.h2{font-size:26px!important}
+.cat-head h2{font-size:24px!important}
+.doc h2{font-size:22px!important}
+.dr h2{font-size:22px}
+h1,h2,h3,.h2,.h3{overflow-wrap:break-word;hyphens:auto}
+}
+@media (max-width:430px){.hdr-right .btn{display:none}.hdr-right{gap:10px}}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)!important}.doc,.toc{min-width:0}.doc h2,.doc h3,.doc p,.doc li,td,th{overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
